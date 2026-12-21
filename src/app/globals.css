@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0b3d6e;
+  --color-brand-green: #2e9e4f;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+  :focus-visible {
+    outline: 2px solid #0b3d6e;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
